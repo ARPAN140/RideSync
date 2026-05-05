@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RideSync</string>
+    <string name="tagline">Find your ride buddy instantly</string>
+
+    <!-- Auth -->
+    <string name="login">Sign In</string>
+    <string name="register">Create Account</string>
+    <string name="email_hint">College Email</string>
+    <string name="password_hint">Password</string>
+    <string name="name_hint">Full Name</string>
+    <string name="phone_hint">Phone Number (with country code)</string>
+    <string name="branch_hint">Branch (optional)</string>
+    <string name="year_hint">Year (optional)</string>
+    <string name="no_account">Don\'t have an account? Sign Up</string>
+    <string name="have_account">Already have an account? Sign In</string>
+    <string name="email_domain_error">Please use your JIIT email (@mail.jiit.ac.in)</string>
+    <string name="empty_field_error">This field cannot be empty</string>
+    <string name="password_short_error">Password must be at least 6 characters</string>
+    <string name="phone_error">Please enter a valid phone number</string>
+    <string name="registering">Creating your account…</string>
+    <string name="signing_in">Signing in…</string>
+
+    <!-- Home -->
+    <string name="where_are_you_going">Where are you going?</string>
+    <string name="active_right_now">Active Right Now</string>
+    <string name="people_active">%d people active</string>
+    <string name="one_person_active">1 person active</string>
+    <string name="dest_obs">OBS</string>
+    <string name="dest_bot">BOT</string>
+    <string name="dest_jiit">JIIT 62</string>
+    <string name="dest_custom">Custom</string>
+    <string name="going_to">going to %s</string>
+
+    <!-- Post -->
+    <string name="post_created">You\'re now visible! Others heading to %s can see you.</string>
+    <string name="rate_limit_error">Please wait before posting again. Cooldown: %d minutes remaining.</string>
+    <string name="already_active">You already have an active post for %s</string>
+    <string name="cancel_post">Cancel My Post</string>
+    <string name="post_cancelled">Your post has been cancelled.</string>
+    <string name="custom_destination">Custom Destination</string>
+    <string name="enter_destination">Enter destination name</string>
+    <string name="destination_empty_error">Please enter a destination</string>
+    <string name="go">GO</string>
+    <string name="cancel">Cancel</string>
+    <string name="vacant_seats_hint">Vacant Seats</string>
+    <string name="seats_available">%d seat(s) vacant</string>
+    <string name="one_seat_available">1 seat vacant</string>
+
+    <!-- Matching -->
+    <string name="people_going_to">People going to %s</string>
+    <string name="no_one_yet">No one yet. Be the first! 🚀</string>
+    <string name="message">Message</string>
+    <string name="message_via_whatsapp">Chat on WhatsApp</string>
+    <string name="whatsapp_not_installed">WhatsApp is not installed</string>
+    <string name="whatsapp_message">Hey! I\'m also heading to %s. Want to share a ride? 🚗 (via RideSync)</string>
+
+    <!-- General -->
+    <string name="just_now">just now</string>
+    <string name="mins_ago">%d min ago</string>
+    <string name="logout">Logout</string>
+    <string name="profile">Profile</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="loading">Loading…</string>
+    <string name="rides_joined">%d rides</string>
+</resources>
